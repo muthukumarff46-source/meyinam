@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 270" fill="none">
+  <defs>
+    <linearGradient id="trBg" x1="0" y1="0" x2="360" y2="270" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F6F0FF"/>
+      <stop offset="100%" stop-color="#FDF2FA"/>
+    </linearGradient>
+    <linearGradient id="trGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8B23E6"/>
+      <stop offset="60%" stop-color="#DD1D88"/>
+      <stop offset="100%" stop-color="#FF6E36"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="360" height="270" rx="18" fill="url(#trBg)"/>
+  <circle cx="290" cy="58" r="46" fill="#E9D5FF" opacity="0.6"/>
+  <circle cx="62" cy="212" r="42" fill="#FBCFE8" opacity="0.55"/>
+
+  <!-- Workstation Monitor -->
+  <rect x="54" y="42" width="252" height="156" rx="14" fill="#131B4B"/>
+  <rect x="64" y="52" width="232" height="136" rx="8" fill="#1E2763"/>
+
+  <!-- Code & AI Lab Modules on screen -->
+  <rect x="78" y="66" width="128" height="108" rx="8" fill="#0F153D"/>
+  <circle cx="92" cy="79" r="3.5" fill="#FF6E36"/>
+  <circle cx="103" cy="79" r="3.5" fill="#FBBF24"/>
+  <circle cx="114" cy="79" r="3.5" fill="#34D399"/>
+  <rect x="88" y="94" width="68" height="6" rx="3" fill="#A78BFA"/>
+  <rect x="88" y="108" width="96" height="6" rx="3" fill="#F472B6"/>
+  <rect x="98" y="122" width="76" height="6" rx="3" fill="#60A5FA"/>
+  <rect x="98" y="136" width="84" height="6" rx="3" fill="#34D399"/>
+  <rect x="88" y="150" width="56" height="6" rx="3" fill="#E2E8F0" opacity="0.7"/>
+
+  <!-- Right AI Module Card inside monitor -->
+  <rect x="214" y="66" width="68" height="52" rx="8" fill="url(#trGrad)"/>
+  <text x="248" y="97" text-anchor="middle" fill="#FFFFFF" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="16" font-weight="800">AI</text>
+  <rect x="214" y="126" width="68" height="48" rx="8" fill="rgba(255,255,255,0.1)"/>
+  <path d="M228 158 L242 144 L252 152 L268 136" stroke="#F472B6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Monitor Stand & Desk -->
+  <rect x="162" y="198" width="36" height="18" fill="#BFC7E3"/>
+  <rect x="132" y="214" width="96" height="9" rx="4.5" fill="#DCE1F2"/>
+
+  <!-- Graduation / Certification Floating Badge -->
+  <rect x="248" y="170" width="86" height="58" rx="12" fill="#FFFFFF" stroke="#EADDFB"/>
+  <path d="M291 182 L310 190 L291 198 L272 190 L291 182Z" fill="url(#trGrad)"/>
+  <path d="M279 194 V203 C279 206 284 209 291 209 C298 209 303 206 303 203 V194" stroke="#8B23E6" stroke-width="2" fill="none"/>
+  <rect x="266" y="215" width="50" height="5" rx="2.5" fill="#131C4E" opacity="0.75"/>
+</svg>
