@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" fill="none">
+  <defs>
+    <linearGradient id="mktBg" x1="0" y1="0" x2="400" y2="250" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDF4FF"/>
+      <stop offset="100%" stop-color="#EEF2FF"/>
+    </linearGradient>
+    <linearGradient id="igGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F58529"/>
+      <stop offset="50%" stop-color="#DD2A7B"/>
+      <stop offset="100%" stop-color="#8134AF"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="400" height="250" fill="url(#mktBg)"/>
+  <ellipse cx="200" cy="212" rx="145" ry="16" fill="#D9D2ED" opacity="0.55"/>
+
+  <!-- Laptop Screen -->
+  <rect x="66" y="34" width="268" height="164" rx="14" fill="#161D4A"/>
+  <rect x="74" y="42" width="252" height="148" rx="9" fill="#FFFFFF"/>
+
+  <!-- Social Campaign Cards on Screen -->
+  <rect x="86" y="54" width="106" height="122" rx="10" fill="url(#igGrad)"/>
+  <rect x="115" y="76" width="48" height="48" rx="12" stroke="#FFFFFF" stroke-width="3.5"/>
+  <circle cx="139" cy="100" r="11" stroke="#FFFFFF" stroke-width="3.5"/>
+  <circle cx="152" cy="87" r="3" fill="#FFFFFF"/>
+  <rect x="104" y="140" width="70" height="8" rx="4" fill="#FFFFFF" opacity="0.85"/>
+  <rect x="114" y="154" width="50" height="6" rx="3" fill="#FFFFFF" opacity="0.6"/>
+
+  <!-- Facebook / Performance Card -->
+  <rect x="202" y="54" width="112" height="72" rx="10" fill="#1877F2"/>
+  <path d="M262 126 V99 H271 L272.5 88 H262 V81.5 C262 78.3 262.9 76.2 267.4 76.2 H273 V66.5 C272 66.4 268.7 66.1 264.9 66.1 C256.9 66.1 251.4 71 251.4 80 V88 H242 V99 H251.4 V126 H262Z" fill="#FFFFFF"/>
+
+  <!-- Analytics Growth Strip -->
+  <rect x="202" y="134" width="112" height="42" rx="10" fill="#F5F2FC"/>
+  <rect x="214" y="156" width="10" height="12" rx="3" fill="#8B23E6"/>
+  <rect x="230" y="150" width="10" height="18" rx="3" fill="#DD1D88"/>
+  <rect x="246" y="144" width="10" height="24" rx="3" fill="#FF6E36"/>
+  <path d="M266 162 L278 150 L286 155 L302 142" stroke="#16A34A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Laptop Base -->
+  <path d="M40 198 H360 L342 214 H58 L40 198Z" fill="#D5DBEE"/>
+  <rect x="168" y="198" width="64" height="5" rx="2.5" fill="#A9B3D6"/>
+</svg>

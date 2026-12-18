@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" fill="none">
+  <defs>
+    <linearGradient id="bgWash" x1="0" y1="0" x2="640" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FAF6FF"/>
+      <stop offset="55%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FFF2F9"/>
+    </linearGradient>
+    <linearGradient id="gradBrand" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8B23E6"/>
+      <stop offset="55%" stop-color="#DD1D88"/>
+      <stop offset="100%" stop-color="#FF6E36"/>
+    </linearGradient>
+    <linearGradient id="gradScreen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0E1542"/>
+      <stop offset="100%" stop-color="#1E1859"/>
+    </linearGradient>
+    <linearGradient id="gradChart" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#8B23E6"/>
+      <stop offset="100%" stop-color="#FF6E36"/>
+    </linearGradient>
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#181242" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="640" height="480" rx="28" fill="url(#bgWash)"/>
+
+  <!-- Ambient glowing orbs -->
+  <circle cx="485" cy="120" r="110" fill="#F6D5F7" opacity="0.45"/>
+  <circle cx="150" cy="340" r="95" fill="#FFE2D4" opacity="0.45"/>
+
+  <!-- Sweeping corporate ribbon -->
+  <path d="M36 335 C120 420 490 420 592 260" stroke="url(#gradBrand)" stroke-width="10" stroke-linecap="round" opacity="0.22"/>
+  <path d="M58 145 C180 55 440 50 572 155" stroke="url(#gradBrand)" stroke-width="4" stroke-linecap="round" opacity="0.32"/>
+
+  <!-- Main Laptop Mockup -->
+  <g filter="url(#softShadow)">
+    <!-- Screen Bezel -->
+    <rect x="118" y="88" width="404" height="252" rx="18" fill="#171E4B"/>
+    <rect x="128" y="98" width="384" height="232" rx="12" fill="url(#gradScreen)"/>
+    <!-- Camera dot -->
+    <circle cx="320" cy="93" r="2.5" fill="#4E588D"/>
+
+    <!-- Top Dashboard Navbar inside screen -->
+    <rect x="142" y="112" width="356" height="28" rx="7" fill="rgba(255,255,255,0.08)"/>
+    <circle cx="158" cy="126" r="5" fill="#FF6E36"/>
+    <circle cx="174" cy="126" r="5" fill="#DD1D88"/>
+    <circle cx="190" cy="126" r="5" fill="#8B23E6"/>
+    <rect x="392" y="119" width="92" height="14" rx="7" fill="url(#gradBrand)"/>
+
+    <!-- Left Analytics Card -->
+    <rect x="142" y="150" width="168" height="106" rx="10" fill="rgba(255,255,255,0.09)" stroke="rgba(255,255,255,0.12)"/>
+    <rect x="156" y="164" width="76" height="8" rx="4" fill="rgba(255,255,255,0.55)"/>
+    <rect x="156" y="178" width="48" height="6" rx="3" fill="rgba(255,255,255,0.3)"/>
+    <rect x="158" y="218" width="16" height="26" rx="4" fill="#8B23E6"/>
+    <rect x="182" y="206" width="16" height="38" rx="4" fill="#B522C8"/>
+    <rect x="206" y="196" width="16" height="48" rx="4" fill="#DD1D88"/>
+    <rect x="230" y="186" width="16" height="58" rx="4" fill="#FF6E36"/>
+    <rect x="254" y="174" width="16" height="70" rx="4" fill="url(#gradChart)"/>
+
+    <!-- Right AI & Automation Card -->
+    <rect x="322" y="150" width="176" height="106" rx="10" fill="rgba(255,255,255,0.09)" stroke="rgba(255,255,255,0.12)"/>
+    <circle cx="352" cy="182" r="16" fill="url(#gradBrand)"/>
+    <path d="M346 182L350 186L358 178" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="378" y="172" width="104" height="8" rx="4" fill="#FFFFFF" opacity="0.85"/>
+    <rect x="378" y="186" width="74" height="6" rx="3" fill="#FFFFFF" opacity="0.4"/>
+    <path d="M338 228 C365 208 390 234 420 212 C448 192 468 206 484 196" stroke="#FF85D0" stroke-width="3" stroke-linecap="round" fill="none"/>
+
+    <!-- Bottom Code & Video Pipeline Strip -->
+    <rect x="142" y="266" width="356" height="50" rx="10" fill="rgba(255,255,255,0.07)"/>
+    <rect x="156" y="280" width="90" height="8" rx="4" fill="#70D6FF"/>
+    <rect x="156" y="295" width="130" height="7" rx="3.5" fill="rgba(255,255,255,0.35)"/>
+    <rect x="358" y="278" width="124" height="24" rx="12" fill="rgba(255,255,255,0.14)"/>
+    <circle cx="374" cy="290" r="6" fill="#32E6A8"/>
+    <rect x="388" y="286" width="80" height="8" rx="4" fill="#FFFFFF" opacity="0.8"/>
+
+    <!-- Laptop Base -->
+    <path d="M84 340 H556 L532 362 C528 366 522 368 515 368 H125 C118 368 112 366 108 362 L84 340Z" fill="#DFE3F0"/>
+    <rect x="276" y="340" width="88" height="7" rx="3.5" fill="#B5BDD9"/>
+  </g>
+
+  <!-- Floating AI Core Card (Top Right) -->
+  <g filter="url(#softShadow)">
+    <rect x="444" y="54" width="142" height="72" rx="16" fill="#FFFFFF" stroke="#ECE6FA"/>
+    <rect x="458" y="68" width="42" height="42" rx="11" fill="url(#gradBrand)"/>
+    <text x="479" y="95" text-anchor="middle" fill="#FFFFFF" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="16" font-weight="800">AI</text>
+    <rect x="510" y="74" width="60" height="8" rx="4" fill="#131C4E"/>
+    <rect x="510" y="88" width="44" height="6" rx="3" fill="#9A94B8"/>
+    <rect x="510" y="100" width="52" height="6" rx="3" fill="#E91E8C" opacity="0.65"/>
+  </g>
+
+  <!-- Floating Growth Card (Bottom Left) -->
+  <g filter="url(#softShadow)">
+    <rect x="48" y="274" width="146" height="72" rx="16" fill="#FFFFFF" stroke="#ECE6FA"/>
+    <circle cx="78" cy="310" r="18" fill="#FDF1FA"/>
+    <path d="M68 315L75 307L80 312L89 302" stroke="#DD1D88" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="106" y="294" width="70" height="8" rx="4" fill="#131C4E"/>
+    <rect x="106" y="308" width="52" height="6" rx="3" fill="#8B23E6" opacity="0.7"/>
+    <rect x="106" y="320" width="60" height="6" rx="3" fill="#C6C1DE"/>
+  </g>
+</svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 260" fill="none">
+  <defs>
+    <linearGradient id="aiBg" x1="0" y1="0" x2="420" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070B28"/>
+      <stop offset="60%" stop-color="#141145"/>
+      <stop offset="100%" stop-color="#22104F"/>
+    </linearGradient>
+    <linearGradient id="neonGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9B23EA"/>
+      <stop offset="55%" stop-color="#E91E8C"/>
+      <stop offset="100%" stop-color="#FF7A3D"/>
+    </linearGradient>
+    <linearGradient id="armMetal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6F7FF"/>
+      <stop offset="55%" stop-color="#C9D1EE"/>
+      <stop offset="100%" stop-color="#8F98C4"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="420" height="260" rx="18" fill="url(#aiBg)"/>
+
+  <!-- Neural circuit lines -->
+  <path d="M220 40 H360 L385 65 M240 215 H365 L395 185 M270 130 H390" stroke="#7E3AF2" stroke-width="1.5" opacity="0.45"/>
+  <circle cx="360" cy="40" r="3" fill="#E91E8C"/>
+  <circle cx="365" cy="215" r="3" fill="#FF7A3D"/>
+  <circle cx="390" cy="130" r="4" fill="#A855F7"/>
+
+  <!-- Glowing AI Core Square -->
+  <g filter="url(#glow)">
+    <rect x="238" y="78" width="104" height="104" rx="22" fill="url(#neonGrad)" opacity="0.28"/>
+  </g>
+  <rect x="246" y="86" width="88" height="88" rx="18" fill="#18124D" stroke="url(#neonGrad)" stroke-width="3"/>
+  <path d="M290 68 V86 M290 174 V192 M228 130 H246 M334 130 H352" stroke="#E879F9" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Sleek Robotic Arm & Hand reaching from left -->
+  <path d="M-10 195 L88 152 L112 174 L12 222 Z" fill="url(#armMetal)"/>
+  <circle cx="104" cy="162" r="18" fill="#3B4274" stroke="#E5E9FA" stroke-width="3"/>
+  <path d="M114 150 L176 126 C184 123 192 128 193 136 L195 152 C195 160 189 166 181 167 L120 174 Z" fill="url(#armMetal)"/>
+  <!-- Articulated Robotic Index Finger pointing toward AI Core -->
+  <path d="M188 132 L238 128" stroke="url(#armMetal)" stroke-width="11" stroke-linecap="round"/>
+  <circle cx="240" cy="128" r="6" fill="#FF6AC2" filter="url(#glow)"/>
+  <!-- Secondary fingers -->
+  <path d="M188 147 L218 149" stroke="#C0C8EA" stroke-width="8" stroke-linecap="round"/>
+  <path d="M185 160 L210 165" stroke="#9EA7CE" stroke-width="7" stroke-linecap="round"/>
+</svg>

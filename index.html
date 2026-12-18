@@ -1,0 +1,1194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Meyinam Technologies Pvt Ltd — Tamil Nadu's Next-Gen Digital Partner. Empowering businesses with AI solutions, digital marketing, branding, web & app development, automation, training, and SheConnect.">
+  <title>Meyinam Technologies Pvt Ltd | Tamil Nadu's Next-Gen Digital Partner</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Top-Right Decorative Corporate Wave Backdrop -->
+  <div class="hero-top-wave" aria-hidden="true">
+    <svg viewBox="0 0 600 420" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+      <defs>
+        <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#8000B0"/>
+          <stop offset="52%" stop-color="#E600A9"/>
+          <stop offset="100%" stop-color="#FF9900"/>
+        </linearGradient>
+        <linearGradient id="waveGrad2" x1="15%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#FFC400" stop-opacity="0.72"/>
+          <stop offset="45%" stop-color="#FF9900" stop-opacity="0.65"/>
+          <stop offset="80%" stop-color="#E600A9" stop-opacity="0.35"/>
+          <stop offset="100%" stop-color="#520080" stop-opacity="0.1"/>
+        </linearGradient>
+      </defs>
+      <path d="M120 0H600V240C520 185 455 155 370 118C265 72 195 45 120 0Z" fill="url(#waveGrad1)"/>
+      <path d="M235 0H600V310C520 245 435 190 345 140C285 107 255 55 235 0Z" fill="url(#waveGrad2)"/>
+      <path d="M90 12C225 90 365 160 595 270" stroke="rgba(255,255,255,0.45)" stroke-width="2" fill="none"/>
+    </svg>
+  </div>
+
+  <!-- 1. HEADER -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="brand-lockup" aria-label="Meyinam Technologies Pvt Ltd Home">
+        <img src="assets/meyinam-logo.jpg" alt="Meyinam Technologies Pvt Ltd Official Logo" class="brand-logo" width="60" height="52">
+        <div class="brand-text">
+          <span class="brand-name">MEYINAM TECHNOLOGIES PVT LTD</span>
+          <span class="brand-tagline">Tamil Nadu's Next-Gen Digital Partner</span>
+        </div>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#hero" class="nav-link active" data-section="hero">Home</a></li>
+          <li><a href="#about" class="nav-link" data-section="about">About Us</a></li>
+          <li class="nav-dropdown-item">
+            <a href="#services" class="nav-link has-dropdown" data-section="services" aria-expanded="false" aria-controls="services-dropdown">
+              Services
+              <svg class="chevron-icon" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M4 6L8 10L12 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <div class="nav-dropdown" id="services-dropdown" role="menu">
+              <a href="#services" role="menuitem" data-service-focus="digital-marketing">Digital Marketing</a>
+              <a href="#services" role="menuitem" data-service-focus="ai-video">AI Video Creation</a>
+              <a href="#services" role="menuitem" data-service-focus="branding">Branding &amp; Creative Design</a>
+              <a href="#services" role="menuitem" data-service-focus="web-dev">Web Development</a>
+              <a href="#services" role="menuitem" data-service-focus="app-dev">App Development</a>
+              <a href="#services" role="menuitem" data-service-focus="ai-agents">AI Agents &amp; Automation</a>
+              <div class="dropdown-divider"></div>
+              <a href="#ai-solutions" role="menuitem">AI Solutions Banner</a>
+            </div>
+          </li>
+          <li><a href="#training" class="nav-link" data-section="training">Training</a></li>
+          <li><a href="#sheconnect" class="nav-link" data-section="sheconnect">SheConnect</a></li>
+          <li><a href="#portfolio" class="nav-link" data-section="portfolio">Portfolio</a></li>
+          <li><a href="#blog" class="nav-link" data-open-blog="true">Blog</a></li>
+          <li><a href="#contact-cta" class="nav-link" data-section="contact-cta">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn btn-gradient btn-sm header-cta" data-open-contact="General Inquiry">
+          <span>Let's Talk</span>
+          <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M4.5 10H15.5M15.5 10L11 5.5M15.5 10L11 14.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+      <nav aria-label="Mobile navigation">
+        <ul class="mobile-nav-list">
+          <li><a href="#hero" class="mobile-nav-link">Home</a></li>
+          <li><a href="#about" class="mobile-nav-link">About Us</a></li>
+          <li><a href="#services" class="mobile-nav-link">Services</a></li>
+          <li><a href="#ai-solutions" class="mobile-nav-link">AI Solutions</a></li>
+          <li><a href="#training" class="mobile-nav-link">Training &amp; Academy</a></li>
+          <li><a href="#sheconnect" class="mobile-nav-link">SheConnect</a></li>
+          <li><a href="#portfolio" class="mobile-nav-link">Portfolio</a></li>
+          <li><a href="#blog" class="mobile-nav-link" data-open-blog="true">Blog</a></li>
+          <li><a href="#contact-cta" class="mobile-nav-link">Contact</a></li>
+        </ul>
+        <div class="mobile-drawer-cta">
+          <button type="button" class="btn btn-gradient btn-block" data-open-contact="General Inquiry">
+            <span>Let's Talk</span>
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="M4.5 10H15.5M15.5 10L11 5.5M15.5 10L11 14.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- 2. HERO SECTION -->
+    <section class="hero-section" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="eyebrow-pill">Technology | AI | Marketing | Automation</div>
+          <h1 class="hero-title">
+            Empowering Businesses with
+            <span class="gradient-text">Technology, AI &amp; Digital Innovation.</span>
+          </h1>
+          <p class="hero-description">
+            We help businesses transform ideas into digital experiences through AI-powered solutions, creative marketing, intelligent automation, and modern technology.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#services" class="btn btn-gradient">
+              <span>Explore Our Services</span>
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M4.5 10H15.5M15.5 10L11 5.5M15.5 10L11 14.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <button type="button" class="btn btn-outline" data-open-contact="Project Consultation">
+              <span>Let's Talk</span>
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M17 9.5C17 13.09 13.866 16 10 16C8.82 16 7.707 15.73 6.732 15.252L3 16.5L4.043 13.37C3.38 12.26 3 10.927 3 9.5C3 5.91 6.134 3 10 3C13.866 3 17 5.91 17 9.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+                <circle cx="7.5" cy="9.5" r="0.9" fill="currentColor"/>
+                <circle cx="10" cy="9.5" r="0.9" fill="currentColor"/>
+                <circle cx="12.5" cy="9.5" r="0.9" fill="currentColor"/>
+              </svg>
+            </button>
+          </div>
+
+          <div class="hero-pillars" aria-label="Core capabilities">
+            <div class="hero-pillar">
+              <span class="pillar-icon pillar-pink" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M4.5 16.5C3 18 3 21 3 21C3 21 6 21 7.5 19.5C8.328 18.672 8.328 17.328 7.5 16.5C6.672 15.672 5.328 15.672 4.5 16.5Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M12 15L9 12C9.5 9.5 11.5 6 16.5 4C18.5 3.2 20.5 3.5 20.5 3.5C20.5 3.5 20.8 5.5 20 7.5C18 12.5 14.5 14.5 12 15Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M9 12L5.5 11.5L7.5 8.5L11 9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M12 15L12.5 18.5L15.5 16.5L15 13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+              <div class="pillar-text">
+                <strong>Build</strong>
+                <span>Digital Presence</span>
+              </div>
+            </div>
+
+            <div class="hero-pillar">
+              <span class="pillar-icon pillar-purple" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.8"/>
+                  <path d="M19.4 15A1.65 1.65 0 0 0 19.73 16.82L19.79 16.88A2 2 0 1 1 16.96 19.71L16.9 19.65A1.65 1.65 0 0 0 15.08 19.32A1.65 1.65 0 0 0 14 20.83V21A2 2 0 1 1 10 21V20.91A1.65 1.65 0 0 0 8.92 19.4A1.65 1.65 0 0 0 7.1 19.73L7.04 19.79A2 2 0 1 1 4.21 16.96L4.27 16.9A1.65 1.65 0 0 0 4.6 15.08A1.65 1.65 0 0 0 3.09 14H3A2 2 0 1 1 3 10H3.09A1.65 1.65 0 0 0 4.6 8.92A1.65 1.65 0 0 0 4.27 7.1L4.21 7.04A2 2 0 1 1 7.04 4.21L7.1 4.27A1.65 1.65 0 0 0 8.92 4.6H9A1.65 1.65 0 0 0 10 3.09V3A2 2 0 1 1 14 3V3.09A1.65 1.65 0 0 0 15.08 4.6A1.65 1.65 0 0 0 16.9 4.27L16.96 4.21A2 2 0 1 1 19.79 7.04L19.73 7.1A1.65 1.65 0 0 0 19.4 8.92V9A1.65 1.65 0 0 0 20.91 10H21A2 2 0 1 1 21 14H20.91A1.65 1.65 0 0 0 19.4 15Z" stroke="currentColor" stroke-width="1.6"/>
+                </svg>
+              </span>
+              <div class="pillar-text">
+                <strong>Automate</strong>
+                <span>Business Processes</span>
+              </div>
+            </div>
+
+            <div class="hero-pillar">
+              <span class="pillar-icon pillar-magenta" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M4 20H20" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                  <rect x="5" y="13" width="3" height="5" rx="1" fill="currentColor" opacity="0.55"/>
+                  <rect x="10.5" y="9" width="3" height="9" rx="1" fill="currentColor" opacity="0.8"/>
+                  <rect x="16" y="5" width="3" height="13" rx="1" fill="currentColor"/>
+                </svg>
+              </span>
+              <div class="pillar-text">
+                <strong>Grow</strong>
+                <span>Your Business</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Visual & Floating Tech/AI Elements -->
+        <div class="hero-visual reveal reveal-delay-1">
+          <div class="hero-orbit-glow" aria-hidden="true">
+            <svg viewBox="0 0 560 440" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="orbitRibbon" x1="0%" y1="60%" x2="100%" y2="20%">
+                  <stop offset="0%" stop-color="#E600A9" stop-opacity="0.72"/>
+                  <stop offset="50%" stop-color="#8000B0" stop-opacity="0.65"/>
+                  <stop offset="100%" stop-color="#FF9900" stop-opacity="0.72"/>
+                </linearGradient>
+              </defs>
+              <path d="M45 310C15 215 110 105 280 95C445 85 535 160 520 250C505 335 375 390 190 365" stroke="url(#orbitRibbon)" stroke-width="14" stroke-linecap="round" opacity="0.32"/>
+              <path d="M85 335C55 245 140 135 300 125C455 115 520 185 495 265" stroke="url(#orbitRibbon)" stroke-width="4" stroke-linecap="round" opacity="0.55"/>
+            </svg>
+          </div>
+
+          <div class="hero-photo-frame">
+            <img src="assets/hero-tech.png" alt="Modern business technology dashboard, AI analytics, and digital solutions by Meyinam Technologies" class="hero-photo" width="520" height="390">
+          </div>
+
+          <!-- Floating UI Icons -->
+          <div class="float-badge float-ai" title="Artificial Intelligence Solutions">
+            <div class="float-icon-box bg-grad-purple">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <rect x="6" y="6" width="12" height="12" rx="2.5" stroke="white" stroke-width="1.8"/>
+                <path d="M9 14.5L10.8 9.5L12.6 14.5M9.5 13H12.1M15 9.5V14.5" stroke="white" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M9 3V6M15 3V6M9 18V21M15 18V21M3 9H6M3 15H6M18 9H21M18 15H21" stroke="white" stroke-width="1.6" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <span class="sr-only">AI Technology</span>
+          </div>
+
+          <div class="float-badge float-video" title="AI Video Creation">
+            <div class="float-icon-box bg-grad-pink">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <rect x="3" y="5" width="18" height="14" rx="3" stroke="white" stroke-width="1.8"/>
+                <path d="M10 9.5L15 12L10 14.5V9.5Z" fill="white"/>
+              </svg>
+            </div>
+            <span class="sr-only">Video Creation</span>
+          </div>
+
+          <div class="float-badge float-code" title="Web & App Development">
+            <div class="float-icon-box bg-grad-indigo">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M8 8L4 12L8 16M16 8L20 12L16 16M13.5 6.5L10.5 17.5" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <span class="sr-only">Coding &amp; Development</span>
+          </div>
+
+          <div class="float-badge float-analytics" title="Business Analytics">
+            <div class="float-icon-box bg-white-card">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <rect x="4" y="13" width="3.5" height="7" rx="1" fill="#520080"/>
+                <rect x="10.25" y="9" width="3.5" height="11" rx="1" fill="#8000B0"/>
+                <rect x="16.5" y="4" width="3.5" height="16" rx="1" fill="#E600A9"/>
+              </svg>
+            </div>
+            <span class="sr-only">Analytics</span>
+          </div>
+
+          <div class="float-badge float-marketing" title="Digital Marketing">
+            <div class="float-icon-box bg-white-card">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M18 8C19.6569 8 21 9.34315 21 11C21 12.6569 19.6569 14 18 14" stroke="#E600A9" stroke-width="1.8" stroke-linecap="round"/>
+                <path d="M3 10.5V13.5C3 14.6046 3.89543 15.5 5 15.5H7.5L15.5 19V5L7.5 8.5H5C3.89543 8.5 3 9.39543 3 10.5Z" stroke="#E600A9" stroke-width="1.8" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <span class="sr-only">Marketing</span>
+          </div>
+
+          <div class="float-badge float-automation" title="Intelligent Automation">
+            <div class="float-icon-box bg-grad-magenta">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <rect x="3" y="5" width="18" height="14" rx="2.5" stroke="white" stroke-width="1.8"/>
+                <path d="M7 10H17M7 14H13" stroke="white" stroke-width="1.8" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <span class="sr-only">Workflow Automation</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. DIGITAL TRANSFORMATION SECTION -->
+    <section class="transformation-section" id="about">
+      <div class="container">
+        <div class="transformation-card reveal">
+          <div class="transformation-intro">
+            <h2 class="transformation-title">
+              Your Partner in <span class="gradient-text">Digital Transformation</span>
+            </h2>
+            <p class="transformation-desc">
+              From building your digital presence to implementing intelligent AI solutions, we help your business move forward with confidence.
+            </p>
+          </div>
+
+          <div class="transformation-features">
+            <div class="transform-item">
+              <div class="transform-icon icon-pink" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M9 18H15M10 21H14M12 3C8.686 3 6 5.686 6 9C6 11.22 7.207 13.157 9 14.197V15.5C9 15.776 9.224 16 9.5 16H14.5C14.776 16 15 15.776 15 15.5V14.197C16.793 13.157 18 11.22 18 9C18 5.686 15.314 3 12 3Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <h3>Technology Innovation</h3>
+            </div>
+
+            <div class="transform-item">
+              <div class="transform-icon icon-purple" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <rect x="6" y="6" width="12" height="12" rx="2" stroke="currentColor" stroke-width="1.8"/>
+                  <path d="M9.5 14L11 9.5L12.5 14M9.9 12.8H12.1M15 9.5V14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M9 3V6M15 3V6M9 18V21M15 18V21M3 9H6M3 15H6M18 9H21M18 15H21" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <h3>AI-Powered Solutions</h3>
+            </div>
+
+            <div class="transform-item">
+              <div class="transform-icon icon-magenta" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M12 3C7.029 3 3 6.582 3 11C3 14.314 5.239 17.16 8.414 18.382C9.166 18.672 9.5 19.29 9.5 20C9.5 20.552 9.948 21 10.5 21H12C16.971 21 21 16.971 21 12C21 7.029 16.971 3 12 3Z" stroke="currentColor" stroke-width="1.8"/>
+                  <circle cx="8" cy="10" r="1.1" fill="currentColor"/>
+                  <circle cx="11.5" cy="7.5" r="1.1" fill="currentColor"/>
+                  <circle cx="15.5" cy="9.5" r="1.1" fill="currentColor"/>
+                  <circle cx="15" cy="14" r="1.1" fill="currentColor"/>
+                </svg>
+              </div>
+              <h3>Creative Excellence</h3>
+            </div>
+
+            <div class="transform-item">
+              <div class="transform-icon icon-orange" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M4 20H20" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                  <rect x="5" y="13" width="3" height="5" rx="0.8" fill="#FFC400"/>
+                  <rect x="10.5" y="9" width="3" height="9" rx="0.8" fill="#FF9900"/>
+                  <rect x="16" y="5" width="3" height="13" rx="0.8" fill="#E600A9"/>
+                </svg>
+              </div>
+              <h3>Business Growth</h3>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. OUR SERVICES SECTION -->
+    <section class="services-section section-pad" id="services">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="section-pill">Our Services</span>
+          <h2 class="section-title">Complete Digital &amp; AI Solutions for Your Business</h2>
+          <p class="section-subtitle">
+            A comprehensive range of technology, marketing and creative services to build, automate and grow your business.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <!-- Card 1 -->
+          <article class="service-card reveal" data-service-id="digital-marketing">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 28 28" fill="none">
+                <path d="M21 9.5C22.8 10.2 24 11.95 24 14C24 16.05 22.8 17.8 21 18.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <path d="M4 12V16C4 17.1 4.9 18 6 18H9L18 22.5V5.5L9 10H6C4.9 10 4 10.9 4 12Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                <path d="M9 18L10.5 23" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="service-title">Digital Marketing</h3>
+            <p class="service-desc">Grow your brand with result-driven digital marketing strategies.</p>
+            <button type="button" class="btn btn-gradient btn-card" data-open-service="digital-marketing">
+              <span>Explore More</span>
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M4.5 10H15.5M15.5 10L11 5.5M15.5 10L11 14.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="service-card reveal reveal-delay-1" data-service-id="ai-video">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 28 28" fill="none">
+                <rect x="3.5" y="6.5" width="15" height="15" rx="3" stroke="currentColor" stroke-width="2"/>
+                <path d="M18.5 12L24.5 8.5V19.5L18.5 16V12Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                <path d="M9.5 11.5L13.5 14L9.5 16.5V11.5Z" fill="currentColor"/>
+              </svg>
+            </div>
+            <h3 class="service-title">AI Video Creation</h3>
+            <p class="service-desc">Create engaging, high-quality videos with the power of AI.</p>
+            <button type="button" class="btn btn-gradient btn-card" data-open-service="ai-video">
+              <span>Explore More</span>
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M4.5 10H15.5M15.5 10L11 5.5M15.5 10L11 14.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="service-card reveal reveal-delay-2" data-service-id="branding">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 28 28" fill="none">
+                <path d="M13.5 4.5H6.5C5.395 4.5 4.5 5.395 4.5 6.5V13.5L14.5 23.5L23.5 14.5L13.5 4.5Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                <circle cx="9.5" cy="9.5" r="1.5" fill="currentColor"/>
+              </svg>
+            </div>
+            <h3 class="service-title">Branding &amp; Creative Design</h3>
+            <p class="service-desc">Build a strong and memorable brand for your business.</p>
+            <button type="button" class="btn btn-gradient btn-card" data-open-service="branding">
+              <span>Explore More</span>
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M4.5 10H15.5M15.5 10L11 5.5M15.5 10L11 14.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="service-card reveal" data-service-id="web-dev">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 28 28" fill="none">
+                <path d="M9.5 9.5L4.5 14L9.5 18.5M18.5 9.5L23.5 14L18.5 18.5M15.5 7L12.5 21" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="service-title">Web Development</h3>
+            <p class="service-desc">Professional, responsive and SEO-friendly websites for every business.</p>
+            <button type="button" class="btn btn-gradient btn-card" data-open-service="web-dev">
+              <span>Explore More</span>
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M4.5 10H15.5M15.5 10L11 5.5M15.5 10L11 14.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+          </article>
+
+          <!-- Card 5 -->
+          <article class="service-card reveal reveal-delay-1" data-service-id="app-dev">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 28 28" fill="none">
+                <rect x="8" y="3.5" width="12" height="21" rx="2.8" stroke="currentColor" stroke-width="2"/>
+                <path d="M12.5 20.5H15.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="service-title">App Development</h3>
+            <p class="service-desc">Custom mobile applications to digitize and grow your business.</p>
+            <button type="button" class="btn btn-gradient btn-card" data-open-service="app-dev">
+              <span>Explore More</span>
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M4.5 10H15.5M15.5 10L11 5.5M15.5 10L11 14.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+          </article>
+
+          <!-- Card 6 -->
+          <article class="service-card reveal reveal-delay-2" data-service-id="ai-agents">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 28 28" fill="none">
+                <rect x="6" y="8.5" width="16" height="13" rx="3.5" stroke="currentColor" stroke-width="2"/>
+                <path d="M14 4V8.5M11 4H17" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <circle cx="11" cy="14" r="1.4" fill="currentColor"/>
+                <circle cx="17" cy="14" r="1.4" fill="currentColor"/>
+                <path d="M11 18H17" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="service-title">AI Agents &amp; Automation</h3>
+            <p class="service-desc">Automate, assist and grow your business with intelligent AI agents.</p>
+            <button type="button" class="btn btn-gradient btn-card" data-open-service="ai-agents">
+              <span>Explore More</span>
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M4.5 10H15.5M15.5 10L11 5.5M15.5 10L11 14.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. AI SOLUTIONS BANNER -->
+    <section class="ai-banner-section" id="ai-solutions">
+      <div class="container">
+        <div class="ai-banner reveal">
+          <div class="ai-banner-glow" aria-hidden="true"></div>
+
+          <div class="ai-banner-visual">
+            <img src="assets/ai-robot-hand.png" alt="Futuristic AI robotic hand connecting to intelligent neural systems" class="ai-robot-img" width="320" height="180" loading="lazy">
+            
+          </div>
+
+          <div class="ai-banner-content">
+            <h2 class="ai-banner-title">Make Your Business Smarter with AI</h2>
+            <p class="ai-banner-subtitle">
+              Transform repetitive business processes into intelligent workflows with AI agents and automation.
+            </p>
+
+            <div class="ai-capabilities">
+              <div class="ai-cap-item">
+                <span class="ai-cap-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <rect x="5" y="7" width="14" height="11" rx="3" stroke="currentColor" stroke-width="1.7"/>
+                    <path d="M12 3.5V7M9.5 3.5H14.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+                    <circle cx="9.5" cy="12" r="1.2" fill="currentColor"/>
+                    <circle cx="14.5" cy="12" r="1.2" fill="currentColor"/>
+                  </svg>
+                </span>
+                <span>AI Agent Development</span>
+              </div>
+
+              <div class="ai-cap-item">
+                <span class="ai-cap-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.7"/>
+                    <path d="M12 4V6M12 18V20M4 12H6M18 12H20M6.3 6.3L7.8 7.8M16.2 16.2L17.7 17.7M17.7 6.3L16.2 7.8M7.8 16.2L6.3 17.7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+                  </svg>
+                </span>
+                <span>Intelligent Automation</span>
+              </div>
+
+              <div class="ai-cap-item">
+                <span class="ai-cap-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <rect x="4" y="5" width="16" height="12" rx="3" stroke="currentColor" stroke-width="1.7"/>
+                    <path d="M8 17L6 20V17" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+                    <path d="M9 10.5H15M9 13.5H12.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+                  </svg>
+                </span>
+                <span>AI Chatbots</span>
+              </div>
+
+              <div class="ai-cap-item">
+                <span class="ai-cap-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <circle cx="6" cy="6" r="2.5" stroke="currentColor" stroke-width="1.7"/>
+                    <circle cx="18" cy="6" r="2.5" stroke="currentColor" stroke-width="1.7"/>
+                    <circle cx="12" cy="18" r="2.5" stroke="currentColor" stroke-width="1.7"/>
+                    <path d="M8.5 6H15.5M7 8.2L10.7 15.8M17 8.2L13.3 15.8" stroke="currentColor" stroke-width="1.5"/>
+                  </svg>
+                </span>
+                <span>Business Process Automation</span>
+              </div>
+
+              <div class="ai-cap-item">
+                <span class="ai-cap-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <path d="M12 3L14.3 8.5L20 10.8L14.3 13.1L12 18.6L9.7 13.1L4 10.8L9.7 8.5L12 3Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+                <span>Custom AI Solutions</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="ai-banner-cta">
+            <button type="button" class="btn btn-gradient" data-open-service="ai-agents">
+              <span>Explore AI Solutions</span>
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M4.5 10H15.5M15.5 10L11 5.5M15.5 10L11 14.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. WHY CHOOSE MEYINAM SECTION -->
+    <section class="why-section section-pad-sm" id="why-choose">
+      <div class="container why-layout">
+        <div class="why-intro reveal">
+          <span class="section-pill">Why Choose Meyinam?</span>
+          <h2 class="section-title-left">Technology That Moves Your Business Forward</h2>
+          <p class="section-desc-left">
+            A perfect blend of business understanding, creative thinking and modern technology to deliver real results.
+          </p>
+        </div>
+
+        <div class="why-features reveal reveal-delay-1">
+          <div class="why-item">
+            <span class="why-icon" aria-hidden="true">
+              <svg viewBox="0 0 28 28" fill="none">
+                <circle cx="14" cy="14" r="9.5" stroke="currentColor" stroke-width="2"/>
+                <circle cx="14" cy="14" r="5" stroke="currentColor" stroke-width="2"/>
+                <circle cx="14" cy="14" r="1.8" fill="currentColor"/>
+                <path d="M19.5 8.5L23.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </span>
+            <h3>Business-Focused Solutions</h3>
+          </div>
+
+          <div class="why-item">
+            <span class="why-icon" aria-hidden="true">
+              <svg viewBox="0 0 28 28" fill="none">
+                <ellipse cx="14" cy="8" rx="7.5" ry="3" stroke="currentColor" stroke-width="2"/>
+                <path d="M6.5 8V14C6.5 15.657 9.858 17 14 17C18.142 17 21.5 15.657 21.5 14V8" stroke="currentColor" stroke-width="2"/>
+                <path d="M6.5 14V20C6.5 21.657 9.858 23 14 23C18.142 23 21.5 21.657 21.5 20V14" stroke="currentColor" stroke-width="2"/>
+              </svg>
+            </span>
+            <h3>Affordable Technology Services</h3>
+          </div>
+
+          <div class="why-item">
+            <span class="why-icon" aria-hidden="true">
+              <svg viewBox="0 0 28 28" fill="none">
+                <path d="M6 15V13C6 8.582 9.582 5 14 5C18.418 5 22 8.582 22 13V15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <rect x="4" y="13.5" width="4" height="6.5" rx="2" stroke="currentColor" stroke-width="2"/>
+                <rect x="20" y="13.5" width="4" height="6.5" rx="2" stroke="currentColor" stroke-width="2"/>
+                <path d="M20 20C20 22 18 23.5 14.5 23.5H13" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </span>
+            <h3>Dedicated Support</h3>
+          </div>
+
+          <div class="why-item">
+            <span class="why-icon" aria-hidden="true">
+              <svg viewBox="0 0 28 28" fill="none">
+                <path d="M5 19L11 13L15.5 17.5L23 9.5" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M17.5 9.5H23V15" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </span>
+            <h3>Scalable Digital Solutions</h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. LATEST PROJECTS SECTION -->
+    <section class="projects-section section-pad-sm" id="portfolio">
+      <div class="container projects-layout">
+        <div class="projects-intro reveal">
+          <span class="section-pill">Our Work</span>
+          <h2 class="section-title-left">Our Latest Projects</h2>
+          <p class="section-desc-left">
+            A showcase of our creative, technical and AI-powered solutions.
+          </p>
+          <button type="button" class="btn btn-gradient btn-sm" id="view-all-projects-btn">
+            <span>View All Projects</span>
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="M4.5 10H15.5M15.5 10L11 5.5M15.5 10L11 14.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card reveal" data-project-id="website-dev" tabindex="0" role="button" aria-label="View Website Development project details">
+            <div class="project-thumb">
+              <img src="assets/project-web.jpg" alt="Website Development corporate platform showcase" width="260" height="162" loading="lazy">
+              <span class="project-overlay">View Case Study</span>
+            </div>
+            <h3 class="project-label">Website Development</h3>
+          </article>
+
+          <article class="project-card reveal reveal-delay-1" data-project-id="branding-label" tabindex="0" role="button" aria-label="View Branding and Label Design project details">
+            <div class="project-thumb">
+              <img src="assets/project-branding.jpg" alt="Artisanal product branding and jar label design showcase" width="260" height="162" loading="lazy">
+              <span class="project-overlay">View Case Study</span>
+            </div>
+            <h3 class="project-label">Branding &amp; Label Design</h3>
+          </article>
+
+          <article class="project-card reveal reveal-delay-2" data-project-id="ai-video-creation" tabindex="0" role="button" aria-label="View AI Video Creation project details">
+            <div class="project-thumb">
+              <img src="assets/project-video.jpg" alt="AI Video Creation and production editing suite showcase" width="260" height="162" loading="lazy">
+              <span class="project-overlay">View Case Study</span>
+            </div>
+            <h3 class="project-label">AI Video Creation</h3>
+          </article>
+
+          <article class="project-card reveal reveal-delay-1" data-project-id="digital-marketing-work" tabindex="0" role="button" aria-label="View Digital Marketing project details">
+            <div class="project-thumb">
+              <img src="assets/project-marketing.svg" alt="Social media and digital marketing campaign showcase" width="260" height="162" loading="lazy">
+              <span class="project-overlay">View Case Study</span>
+            </div>
+            <h3 class="project-label">Digital Marketing</h3>
+          </article>
+
+          <article class="project-card reveal reveal-delay-2" data-project-id="ai-automation-work" tabindex="0" role="button" aria-label="View AI Automation project details">
+            <div class="project-thumb">
+              <img src="assets/project-automation.jpg" alt="AI Automation robot and workflow system showcase" width="260" height="162" loading="lazy">
+              <span class="project-overlay">View Case Study</span>
+            </div>
+            <h3 class="project-label">AI Automation</h3>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8 & 9. TRAINING & ACADEMY + SHECONNECT COMMUNITY -->
+    <section class="programs-section section-pad-sm" id="programs">
+      <div class="container programs-grid">
+        <!-- 8. Training & Academy -->
+        <article class="program-card training-card reveal" id="training">
+          <div class="program-media training-media">
+            <img src="assets/training-academy.png" alt="Hands-on coding and AI training workstation at Meyinam Academy" width="240" height="280" loading="lazy">
+          </div>
+
+          <div class="program-body">
+            <span class="section-pill">Training &amp; Academy</span>
+            <h2 class="program-title">Learn. Build. Innovate.</h2>
+            <p class="program-desc">
+              Build practical technology and AI skills through hands-on training and real-world projects.
+            </p>
+
+            <ul class="program-checklist">
+              <li>
+                <span class="check-badge" aria-hidden="true">✓</span>
+                <span>AI Agent Development</span>
+              </li>
+              <li>
+                <span class="check-badge" aria-hidden="true">✓</span>
+                <span>Web Development</span>
+              </li>
+              <li>
+                <span class="check-badge" aria-hidden="true">✓</span>
+                <span>Generative AI</span>
+              </li>
+              <li>
+                <span class="check-badge" aria-hidden="true">✓</span>
+                <span>Digital Marketing</span>
+              </li>
+              <li>
+                <span class="check-badge" aria-hidden="true">✓</span>
+                <span>Python Programming</span>
+              </li>
+              <li>
+                <span class="check-badge" aria-hidden="true">✓</span>
+                <span>AI Tools for Business Owners</span>
+              </li>
+            </ul>
+
+            <button type="button" class="btn btn-gradient btn-sm" id="explore-courses-btn">
+              <span>Explore Courses</span>
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M4.5 10H15.5M15.5 10L11 5.5M15.5 10L11 14.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+          </div>
+        </article>
+
+        <!-- 9. SheConnect Community -->
+        <article class="program-card sheconnect-card reveal reveal-delay-1" id="sheconnect">
+          <div class="program-body sheconnect-body">
+            <div class="sheconnect-top-row">
+              <span class="section-pill">SheConnect Community</span>
+              <div class="sheconnect-brand" aria-label="SheConnect by Meyinam">
+                <span class="sheconnect-emblem" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <circle cx="12" cy="12" r="10" fill="url(#sheGrad)"/>
+                    <path d="M12 6.5C13.6 6.5 14.8 7.6 14.8 9C14.8 10.4 13.6 11.5 12 11.5C10.4 11.5 9.2 10.4 9.2 9C9.2 7.6 10.4 6.5 12 6.5ZM7.8 17C8.2 14.6 9.9 13.2 12 13.2C14.1 13.2 15.8 14.6 16.2 17" stroke="white" stroke-width="1.6" stroke-linecap="round"/>
+                    <defs>
+                      <linearGradient id="sheGrad" x1="0" y1="0" x2="24" y2="24">
+                        <stop offset="0%" stop-color="#E600A9"/>
+                        <stop offset="100%" stop-color="#8000B0"/>
+                      </linearGradient>
+                    </defs>
+                  </svg>
+                </span>
+                <div class="sheconnect-brand-text">
+                  <strong>SheConnect</strong>
+                  <span>by Meyinam</span>
+                </div>
+              </div>
+            </div>
+
+            <h2 class="program-title">Empowering Women Entrepreneurs to Grow Together</h2>
+            <p class="program-desc">
+              SheConnect is a community to support women entrepreneurs, home-based business owners, and aspiring businesswomen through learning, networking and technology, and business growth opportunities.
+            </p>
+
+            <button type="button" class="btn btn-gradient btn-sm" data-open-contact="Join SheConnect Community">
+              <span>Join SheConnect</span>
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M4.5 10H15.5M15.5 10L11 5.5M15.5 10L11 14.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+          </div>
+
+          <div class="program-media sheconnect-media">
+            <img src="assets/sheconnect-women.jpg" alt="Women entrepreneurs collaborating together around a laptop in the SheConnect community" width="280" height="240" loading="lazy">
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 10. TESTIMONIALS SECTION -->
+    <section class="testimonials-section section-pad-sm" id="testimonials">
+      <div class="container testimonials-layout">
+        <div class="testimonials-intro reveal">
+          <span class="section-pill">Testimonials</span>
+          <h2 class="section-title-left">What Our Clients Say</h2>
+          <p class="section-desc-left">
+            Real feedback from businesses that have grown with Meyinam Technologies.
+          </p>
+        </div>
+
+        <div class="testimonials-slider-wrap reveal reveal-delay-1" role="region" aria-label="Client testimonials">
+          <button type="button" class="slider-arrow slider-prev" id="testimonial-prev" aria-label="Previous testimonial">
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="M12.5 5L7.5 10L12.5 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+
+          <div class="testimonials-viewport" id="testimonials-viewport">
+            <div class="testimonials-track" id="testimonials-track">
+              <!-- Slide 1 -->
+              <article class="testimonial-card">
+                <img src="assets/client-priya.jpg" alt="Priya R., Small Business Owner" class="testimonial-avatar" width="60" height="60" loading="lazy">
+                <div class="testimonial-content">
+                  <p class="testimonial-quote">
+                    <span class="quote-mark" aria-hidden="true">“</span>The website and digital marketing support from Meyinam helped us get more customers and improve our online presence.<span class="quote-mark" aria-hidden="true">”</span>
+                  </p>
+                  <div class="testimonial-meta">
+                    <div>
+                      <h3 class="client-name">Priya R.</h3>
+                      <span class="client-role">Small Business Owner</span>
+                    </div>
+                    <div class="star-rating" aria-label="Rated 5 out of 5 stars">★★★★★</div>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Slide 2 -->
+              <article class="testimonial-card">
+                <img src="assets/client-karthik.jpg" alt="Karthik S., Product Brand Owner" class="testimonial-avatar" width="60" height="60" loading="lazy">
+                <div class="testimonial-content">
+                  <p class="testimonial-quote">
+                    <span class="quote-mark" aria-hidden="true">“</span>Their AI video creation and branding work was excellent. The team is creative, responsive and very professional.<span class="quote-mark" aria-hidden="true">”</span>
+                  </p>
+                  <div class="testimonial-meta">
+                    <div>
+                      <h3 class="client-name">Karthik S.</h3>
+                      <span class="client-role">Product Brand Owner</span>
+                    </div>
+                    <div class="star-rating" aria-label="Rated 5 out of 5 stars">★★★★★</div>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Slide 3 -->
+              <article class="testimonial-card">
+                <img src="assets/client-divya.jpg" alt="Divya M., Service Business Owner" class="testimonial-avatar" width="60" height="60" loading="lazy">
+                <div class="testimonial-content">
+                  <p class="testimonial-quote">
+                    <span class="quote-mark" aria-hidden="true">“</span>The automation solution they built for our business has saved a lot of time and improved our customer support.<span class="quote-mark" aria-hidden="true">”</span>
+                  </p>
+                  <div class="testimonial-meta">
+                    <div>
+                      <h3 class="client-name">Divya M.</h3>
+                      <span class="client-role">Service Business</span>
+                    </div>
+                    <div class="star-rating" aria-label="Rated 5 out of 5 stars">★★★★★</div>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Slide 4 -->
+              <article class="testimonial-card">
+                <div class="testimonial-avatar testimonial-initials" aria-hidden="true">AK</div>
+                <div class="testimonial-content">
+                  <p class="testimonial-quote">
+                    <span class="quote-mark" aria-hidden="true">“</span>Our new e-commerce website and performance campaigns increased qualified leads while keeping our operations streamlined.<span class="quote-mark" aria-hidden="true">”</span>
+                  </p>
+                  <div class="testimonial-meta">
+                    <div>
+                      <h3 class="client-name">Aravind K.</h3>
+                      <span class="client-role">Retail Brand Founder</span>
+                    </div>
+                    <div class="star-rating" aria-label="Rated 5 out of 5 stars">★★★★★</div>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <button type="button" class="slider-arrow slider-next" id="testimonial-next" aria-label="Next testimonial">
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="M7.5 5L12.5 10L7.5 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+
+          <div class="slider-dots" id="testimonial-dots" aria-label="Testimonial pagination"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. CALL TO ACTION SECTION -->
+    <section class="cta-section" id="contact-cta">
+      <div class="cta-banner">
+        <div class="cta-ribbon-accent" aria-hidden="true">
+          <svg viewBox="0 0 340 160" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+            <path d="M0 0C70 40 155 82 260 160H0V0Z" fill="url(#ctaAccentGrad)" opacity="0.72"/>
+            <defs>
+              <linearGradient id="ctaAccentGrad" x1="0" y1="0" x2="260" y2="160">
+                <stop offset="0%" stop-color="#FF9900"/>
+                <stop offset="55%" stop-color="#E600A9"/>
+                <stop offset="100%" stop-color="#520080"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+
+        <div class="container cta-inner reveal">
+          <div class="cta-left">
+            <div class="cta-plane-icon" aria-hidden="true">
+              <svg viewBox="0 0 36 36" fill="none">
+                <path d="M31 5L15 21M31 5L21 31L15 21L5 15L31 5Z" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <div>
+              <h2 class="cta-title">Have an Idea? Let's Build Something Great Together.</h2>
+              <p class="cta-subtitle">
+                Whether you want to grow your business, build a website, automate workflows, or explore AI, we are ready to help.
+              </p>
+            </div>
+          </div>
+
+          <div class="cta-buttons">
+            <button type="button" class="btn btn-white" data-open-contact="Start a New Project">
+              <span>Start Your Project</span>
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M4.5 10H15.5M15.5 10L11 5.5M15.5 10L11 14.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+            <button type="button" class="btn btn-outline-white" data-open-contact="General Contact">
+              <span>Contact Us</span>
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M17 9.5C17 13.09 13.866 16 10 16C8.82 16 7.707 15.73 6.732 15.252L3 16.5L4.043 13.37C3.38 12.26 3 10.927 3 9.5C3 5.91 6.134 3 10 3C13.866 3 17 5.91 17 9.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+                <circle cx="7.5" cy="9.5" r="0.9" fill="currentColor"/>
+                <circle cx="10" cy="9.5" r="0.9" fill="currentColor"/>
+                <circle cx="12.5" cy="9.5" r="0.9" fill="currentColor"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 12. FOOTER -->
+  <footer class="site-footer" id="footer">
+    <div class="footer-corner-wave" aria-hidden="true">
+      <svg viewBox="0 0 360 220" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+        <defs>
+          <linearGradient id="footerWaveGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#FF9900" stop-opacity="0.85"/>
+            <stop offset="50%" stop-color="#E600A9" stop-opacity="0.8"/>
+            <stop offset="100%" stop-color="#8000B0" stop-opacity="0.75"/>
+          </linearGradient>
+        </defs>
+        <path d="M0 0C55 75 140 155 340 220H0V0Z" fill="url(#footerWaveGrad)" opacity="0.22"/>
+        <path d="M0 60C65 125 145 180 270 220H0V60Z" fill="url(#footerWaveGrad)" opacity="0.48"/>
+      </svg>
+    </div>
+
+    <div class="container footer-main">
+      <div class="footer-grid">
+        <!-- Brand & Social -->
+        <div class="footer-brand">
+          <a href="#hero" class="footer-logo-link" aria-label="Back to top">
+            <img src="assets/meyinam-logo.jpg" alt="Meyinam Technologies Pvt Ltd Official Logo" class="footer-logo" width="110" height="95" loading="lazy">
+          </a>
+          <p class="footer-tagline">Tamil Nadu's Next-Gen Digital Partner</p>
+          <div class="social-links" aria-label="Social media links">
+            <a href="#footer" class="social-link" aria-label="LinkedIn" title="LinkedIn (Connect with Meyinam Technologies)" data-social-info="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="4" stroke="currentColor" stroke-width="1.8"/>
+                <path d="M8 11V16.5M8 8V8.2M12 16.5V11M12 13C12 11.7 13 11 14.2 11C15.5 11 16 11.8 16 13.2V16.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+              </svg>
+            </a>
+            <a href="#footer" class="social-link" aria-label="Instagram" title="Instagram" data-social-info="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.8"/>
+                <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8"/>
+                <circle cx="17.2" cy="6.8" r="1" fill="currentColor"/>
+              </svg>
+            </a>
+            <a href="#footer" class="social-link" aria-label="Facebook" title="Facebook" data-social-info="Facebook">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M14 8H16.5V4.5H13.5C11.3 4.5 10 5.8 10 8V10.5H7.5V14H10V20.5H13.5V14H16L16.5 10.5H13.5V8.5C13.5 8.1 13.7 8 14 8Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <a href="#footer" class="social-link" aria-label="YouTube" title="YouTube" data-social-info="YouTube">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <rect x="3" y="6" width="18" height="12" rx="3.5" stroke="currentColor" stroke-width="1.8"/>
+                <path d="M10.5 9.5L15 12L10.5 14.5V9.5Z" fill="currentColor"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-col">
+          <h3 class="footer-heading">Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#ai-solutions">AI Solutions</a></li>
+            <li><a href="#training">Training &amp; Academy</a></li>
+            <li><a href="#sheconnect">SheConnect</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#blog" data-open-blog="true">Blog</a></li>
+            <li><a href="#contact-cta">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <!-- Our Services -->
+        <div class="footer-col">
+          <h3 class="footer-heading">Our Services</h3>
+          <ul class="footer-links">
+            <li><a href="#services" data-open-service="digital-marketing">Digital Marketing</a></li>
+            <li><a href="#services" data-open-service="ai-video">AI Video Creation</a></li>
+            <li><a href="#services" data-open-service="branding">Branding &amp; Labeling</a></li>
+            <li><a href="#services" data-open-service="web-dev">Web Development</a></li>
+            <li><a href="#services" data-open-service="app-dev">App Development</a></li>
+            <li><a href="#services" data-open-service="ai-agents">AI Agents &amp; Automation</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Information -->
+        <div class="footer-col" id="footer-contact">
+          <h3 class="footer-heading">Contact</h3>
+          <ul class="footer-contact-list">
+            <li>
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 20 20" fill="none">
+                  <rect x="2.5" y="4.5" width="15" height="11" rx="2" stroke="currentColor" stroke-width="1.6"/>
+                  <path d="M3.5 6L10 11L16.5 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+                </svg>
+              </span>
+              <a href="mailto:info@meyinamtech.com">info@meyinamtech.com</a>
+            </li>
+            <li>
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 20 20" fill="none">
+                  <path d="M4.5 3.5H7.5L9 7L7 8.5C7.9 10.4 9.6 12.1 11.5 13L13 11L16.5 12.5V15.5C16.5 16.3 15.8 17 15 17C8.9 17 3 11.1 3 5C3 4.2 3.7 3.5 4.5 3.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+                </svg>
+              </span>
+              <a href="tel:+919876543210">+91 98765 43210</a>
+            </li>
+            <li>
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 20 20" fill="none">
+                  <path d="M10 17.5C10 17.5 15.5 12.8 15.5 8.5C15.5 5.462 13.038 3 10 3C6.962 3 4.5 5.462 4.5 8.5C4.5 12.8 10 17.5 10 17.5Z" stroke="currentColor" stroke-width="1.6"/>
+                  <circle cx="10" cy="8.5" r="2" stroke="currentColor" stroke-width="1.6"/>
+                </svg>
+              </span>
+              <span>Tirunelveli, Tamil Nadu, India</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Newsletter Subscription -->
+        <div class="footer-col footer-newsletter">
+          <h3 class="footer-heading">Stay Connected</h3>
+          <p class="newsletter-desc">Get updates on AI, digital marketing and business growth.</p>
+          <form class="newsletter-form" id="newsletter-form" novalidate>
+            <label for="newsletter-email" class="sr-only">Email address</label>
+            <input type="email" id="newsletter-email" name="email" placeholder="Enter your email" autocomplete="email" required>
+            <button type="submit" class="newsletter-submit" aria-label="Subscribe to newsletter">
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M3 10L17 3.5L13.5 17L10.5 11.5L3 10Z" fill="currentColor"/>
+              </svg>
+            </button>
+          </form>
+          <p class="form-status" id="newsletter-status" role="status" aria-live="polite"></p>
+          <p class="backend-note">Note: Static frontend preview — connect a backend API or email service endpoint to persist subscriptions.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p class="copyright">&copy; <span id="current-year">2026</span> Meyinam Technologies Pvt Ltd. All Rights Reserved.</p>
+        <div class="legal-links">
+          <button type="button" class="legal-link-btn" data-open-legal="privacy">Privacy Policy</button>
+          <span class="legal-sep" aria-hidden="true">|</span>
+          <button type="button" class="legal-link-btn" data-open-legal="terms">Terms &amp; Conditions</button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+      <path d="M10 15.5V4.5M10 4.5L5.5 9M10 4.5L14.5 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </button>
+
+  <!-- INTERACTIVE MODALS -->
+  <!-- Contact / Project Inquiry Modal -->
+  <div class="modal-backdrop" id="contact-modal" role="dialog" aria-modal="true" aria-labelledby="contact-modal-title" hidden>
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" data-close-modal="contact-modal" aria-label="Close modal">&times;</button>
+      <span class="section-pill">Let's Connect</span>
+      <h2 id="contact-modal-title" class="modal-title">Start Your Digital Journey</h2>
+      <p class="modal-subtitle">Share your business goals and our team in Tamil Nadu will prepare a tailored plan.</p>
+
+      <form id="inquiry-form" class="inquiry-form" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="inq-name">Full Name *</label>
+            <input type="text" id="inq-name" name="name" placeholder="Your full name" required>
+          </div>
+          <div class="form-group">
+            <label for="inq-email">Email Address *</label>
+            <input type="email" id="inq-email" name="email" placeholder="you@company.com" required>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="inq-phone">Phone / WhatsApp</label>
+            <input type="tel" id="inq-phone" name="phone" placeholder="+91 98765 43210">
+          </div>
+          <div class="form-group">
+            <label for="inq-topic">Service / Interest *</label>
+            <select id="inq-topic" name="topic" required>
+              <option value="General Inquiry">General Inquiry</option>
+              <option value="Digital Marketing">Digital Marketing</option>
+              <option value="AI Video Creation">AI Video Creation</option>
+              <option value="Branding & Creative Design">Branding &amp; Creative Design</option>
+              <option value="Web Development">Web Development</option>
+              <option value="App Development">App Development</option>
+              <option value="AI Agents & Automation">AI Agents &amp; Automation</option>
+              <option value="Training & Academy">Training &amp; Academy</option>
+              <option value="Join SheConnect Community">Join SheConnect Community</option>
+              <option value="Start a New Project">Start a New Project</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="inq-message">Project Details *</label>
+          <textarea id="inq-message" name="message" rows="3" placeholder="Tell us about your requirements, timeline, or idea..." required></textarea>
+        </div>
+        <p class="backend-note modal-backend-note">
+          Backend integration note: This form validates your input locally. Connect a backend API endpoint (e.g., REST/CRM webhook) to submit inquiries directly, or use the email button below.
+        </p>
+        <p class="form-status" id="inquiry-status" role="status" aria-live="polite"></p>
+        <div class="modal-actions">
+          <button type="submit" class="btn btn-gradient">Validate &amp; Preview Inquiry</button>
+          <a href="mailto:info@meyinamtech.com?subject=Project%20Inquiry%20-%20Meyinam%20Technologies" class="btn btn-outline" id="mailto-fallback">Email Directly</a>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Service / Project / Course Details Modal -->
+  <div class="modal-backdrop" id="detail-modal" role="dialog" aria-modal="true" aria-labelledby="detail-modal-title" hidden>
+    <div class="modal-dialog modal-dialog-lg">
+      <button type="button" class="modal-close" data-close-modal="detail-modal" aria-label="Close modal">&times;</button>
+      <span class="section-pill" id="detail-modal-badge">Details</span>
+      <h2 id="detail-modal-title" class="modal-title">Title</h2>
+      <div id="detail-modal-body" class="detail-modal-body"></div>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-gradient" id="detail-modal-cta">Request Consultation</button>
+        <button type="button" class="btn btn-outline" data-close-modal="detail-modal">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Blog Modal -->
+  <div class="modal-backdrop" id="blog-modal" role="dialog" aria-modal="true" aria-labelledby="blog-modal-title" hidden>
+    <div class="modal-dialog modal-dialog-lg">
+      <button type="button" class="modal-close" data-close-modal="blog-modal" aria-label="Close modal">&times;</button>
+      <span class="section-pill">Insights &amp; Blog</span>
+      <h2 id="blog-modal-title" class="modal-title">Meyinam Digital &amp; AI Insights</h2>
+      <p class="modal-subtitle">Practical guides on AI adoption, creative marketing, and digital growth for modern businesses.</p>
+      <div class="blog-list">
+        <article class="blog-item">
+          <span class="blog-tag">AI &amp; Automation</span>
+          <h3>How Small &amp; Medium Businesses in Tamil Nadu Can Save 15+ Hours Weekly with AI Agents</h3>
+          <p>Discover practical workflows for automating customer support, appointment scheduling, lead follow-ups, and invoice processing without technical overhead.</p>
+        </article>
+        <article class="blog-item">
+          <span class="blog-tag">Marketing &amp; Video</span>
+          <h3>Why AI Video Creation Is Transforming Regional Brand Storytelling</h3>
+          <p>From multilingual product explainers to studio-quality social reels, learn how businesses boost engagement while reducing production turnaround times.</p>
+        </article>
+        <article class="blog-item">
+          <span class="blog-tag">SheConnect Community</span>
+          <h3>Empowering Women Entrepreneurs to Scale Home-Based Brands Online</h3>
+          <p>How packaging design, digital storefronts, and supportive peer networks help women founders turn local craft and service businesses into thriving brands.</p>
+        </article>
+      </div>
+    </div>
+  </div>
+
+  <!-- Legal Modal -->
+  <div class="modal-backdrop" id="legal-modal" role="dialog" aria-modal="true" aria-labelledby="legal-modal-title" hidden>
+    <div class="modal-dialog modal-dialog-lg">
+      <button type="button" class="modal-close" data-close-modal="legal-modal" aria-label="Close modal">&times;</button>
+      <span class="section-pill">Legal Information</span>
+      <h2 id="legal-modal-title" class="modal-title">Privacy Policy</h2>
+      <div id="legal-modal-body" class="legal-modal-body"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
